@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+  --color-critical: #7f1d1d;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 50%, #16213e 100%);
+  min-height: 100vh;
+}
+
+.bug-card {
+  background: linear-gradient(145deg, rgba(30, 30, 45, 0.9), rgba(20, 20, 35, 0.95));
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  transition: all 0.3s ease;
+}
+
+.bug-card:hover {
+  border-color: rgba(220, 38, 38, 0.6);
+  box-shadow: 0 0 30px rgba(220, 38, 38, 0.2);
+  transform: translateY(-4px);
+}
+
+.severity-critical {
+  background: linear-gradient(90deg, #7f1d1d, #991b1b);
+}
+
+.severity-high {
+  background: linear-gradient(90deg, #dc2626, #ef4444);
+}
+
+.severity-medium {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.glitch-text {
+  animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+  0%, 90%, 100% { opacity: 1; transform: translate(0); }
+  91% { opacity: 0.8; transform: translate(-2px, 1px); }
+  92% { opacity: 0.6; transform: translate(2px, -1px); }
+  93% { opacity: 0.9; transform: translate(-1px, 2px); }
+}
+
+.terminal-text {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.skull-icon::before {
+  content: '💀';
+}
